@@ -146,7 +146,7 @@ The application takes a tea-leaf image as input and predicts one of seven catego
 
 > Add your Hugging Face Space URL here:
 >
-> `https://huggingface.co/spaces/<your-space>`
+> `[https://huggingface.co/spaces/<your-space>](https://huggingface.co/spaces/viethung21IT/Phan-loai-benh-la-tra)`
 
 ---
 
